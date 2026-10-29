@@ -82,6 +82,10 @@ En Linux:
 curl -fsSL https://raw.githubusercontent.com/GonzaloRosano/onasor/main/claude.sh | sh
 ```
 
+### Onasor Launcher (en desarrollo)
+
+Lanzador no oficial y gratuito de Minecraft: Java Edition, hecho para instalar y actualizar el modpack Aurelia (Fabric) y entrar a su servidor sin abrir el launcher vanilla. Inicia sesión con tu cuenta Microsoft (código de dispositivo); el token se guarda cifrado en tu equipo y no sale de él. No está afiliado a Mojang ni a Microsoft. Todavía no está disponible. Mirá la [política de privacidad](PRIVACY.md).
+
 ## 🧰 Stack
 
 | Componente | Tecnología |
