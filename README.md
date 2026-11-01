@@ -27,13 +27,13 @@ Source code (MIT): [`GonzaloRosano/onasor-launcher`](https://github.com/GonzaloR
 
 ### Windows: SmartScreen warning
 
-Microsoft shows *“Windows protected your PC”* / *Unknown publisher* because the installer has **no paid Authenticode certificate** yet (Windows does not trust brand-new unsigned apps). This is not malware: the file comes from this repo and you can verify `SHA256SUMS`.
+Microsoft may show *“Windows protected your PC”* / *Unknown publisher* for new installers. This is not malware: the file comes from this repo and you can verify `SHA256SUMS`.
 
 To install anyway:
 1. On the blue screen, click **More info**.
 2. Click **Run anyway**.
 
-Reputation builds slowly as more people download it without reporting it. Removing the warning right away needs a paid code-signing certificate, or free OSS signing only for **public open-source** projects.
+**Code signing:** Windows installers for Onasor Launcher use (or will use) Authenticode signing via [SignPath Foundation](https://signpath.org/) for the open-source project [`onasor-launcher`](https://github.com/GonzaloRosano/onasor-launcher). Policy: [CODE_SIGNING.md](https://github.com/GonzaloRosano/onasor-launcher/blob/master/docs/CODE_SIGNING.md).
 
 ## Other tools (CLI)
 
