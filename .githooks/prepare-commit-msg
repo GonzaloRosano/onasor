@@ -1,0 +1,6 @@
+#!/bin/sh
+# Quita trailers de atribución de agentes (Claude / Cursor) del mensaje de commit.
+msg="$1"
+[ -f "$msg" ] || exit 0
+tmp="$msg.strip"
+sed -E '/^Co-[Aa]uthored-[Bb]y:.*(Cursor|Claude|cursoragent|anthropic)/Id;/^Made-with:/Id;/^Made with Cursor/d' "$msg" > "$tmp" && mv "$tmp" "$msg"
