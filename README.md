@@ -12,6 +12,8 @@ Download the installer, optionally check the SHA-256, done. Source code lives in
 
 Desktop launcher for the Aurelia modpack (Fabric). Windows, Linux, and macOS (Apple Silicon).
 
+Source code (MIT): [`GonzaloRosano/onasor-launcher`](https://github.com/GonzaloRosano/onasor-launcher).
+
 | OS | File |
 | --- | --- |
 | **Windows x64** | [setup.exe](https://github.com/GonzaloRosano/onasor/releases/latest) (Latest = Windows installer) |

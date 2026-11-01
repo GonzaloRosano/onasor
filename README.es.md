@@ -12,6 +12,8 @@ Herramientas de Onasor. Descargá el instalador, verificá el SHA-256 si querés
 
 Launcher de escritorio para el modpack Aurelia (Fabric). Windows, Linux y macOS (Apple Silicon).
 
+Código fuente (MIT): [`GonzaloRosano/onasor-launcher`](https://github.com/GonzaloRosano/onasor-launcher).
+
 | SO | Archivo |
 | --- | --- |
 | **Windows x64** | [setup.exe](https://github.com/GonzaloRosano/onasor/releases/latest) (Latest = instalador Windows) |
