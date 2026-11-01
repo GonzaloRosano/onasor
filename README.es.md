@@ -2,38 +2,31 @@
 
 # Onasor
 
-Herramientas de Onasor. Descargá el instalador, verificá el SHA-256 si querés, y listo. El código fuente está en repos privados.
+Herramientas de Onasor. Descargá el instalador, verificá el SHA-256 si querés, y listo. El código fuente está en repos privados (el launcher es [open source](https://github.com/GonzaloRosano/onasor-launcher)).
 
 [English](README.md) · [Releases](https://github.com/GonzaloRosano/onasor/releases) · [Privacidad](PRIVACY.md)
 
 </div>
 
-## Onasor Launcher
+## Onasor Launcher 0.2.0
 
-Launcher de escritorio para el modpack Aurelia (Fabric). Windows, Linux y macOS (Apple Silicon).
+Launcher de escritorio para el modpack Aurelia (Fabric).
 
 Código fuente (MIT): [`GonzaloRosano/onasor-launcher`](https://github.com/GonzaloRosano/onasor-launcher).
 
-| SO | Archivo |
+| SO | Descargar |
 | --- | --- |
-| **Windows x64** | [setup.exe](https://github.com/GonzaloRosano/onasor/releases/latest) (Latest = instalador Windows) |
-| **Linux x64** | `onasor-launcher_*_amd64.AppImage` en el [mismo release](https://github.com/GonzaloRosano/onasor/releases/latest) |
-| **macOS Apple Silicon** | `onasor-launcher_*_aarch64.dmg` en el [mismo release](https://github.com/GonzaloRosano/onasor/releases/latest) |
+| **Windows x64** | [onasor-launcher_0.2.0_x64-setup.exe](https://github.com/GonzaloRosano/onasor/releases/download/launcher-v0.2.0/onasor-launcher_0.2.0_x64-setup.exe) |
+| **Linux x64** | [onasor-launcher_0.2.0_amd64.AppImage](https://github.com/GonzaloRosano/onasor/releases/download/launcher-v0.2.0/onasor-launcher_0.2.0_amd64.AppImage) |
+| **macOS Apple Silicon** | [onasor-launcher_0.2.0_aarch64.dmg](https://github.com/GonzaloRosano/onasor/releases/download/launcher-v0.2.0/onasor-launcher_0.2.0_aarch64.dmg) |
+| Checksums | [SHA256SUMS](https://github.com/GonzaloRosano/onasor/releases/download/launcher-v0.2.0/SHA256SUMS) |
+| Todos los archivos | [Release launcher-v0.2.0](https://github.com/GonzaloRosano/onasor/releases/tag/launcher-v0.2.0) |
 
-- Windows: ejecutá el setup (sin admin). Se actualiza solo.
-- Linux: `chmod +x` el AppImage y ejecutalo.
-- macOS: abrí el DMG. Si Gatekeeper bloquea: clic derecho → Abrir.
-- Checksums: archivo `SHA256SUMS` del release.
+- **Windows:** ejecutá el setup (sin admin). Si SmartScreen aparece: **Más información → Ejecutar de todas formas**.
+- **Linux:** `chmod +x` el AppImage y ejecutalo.
+- **macOS:** abrí el DMG. Si Gatekeeper bloquea: clic derecho → Abrir.
 
-### Windows: aviso de SmartScreen
-
-Microsoft puede mostrar *“Windows protegió su PC”* / *Unknown publisher* en instaladores nuevos. No es malware: el archivo sale de este repo y podés verificar `SHA256SUMS`.
-
-Para instalar igual:
-1. En la pantalla azul, **Más información**.
-2. **Ejecutar de todas formas**.
-
-**Code signing:** los instaladores de Windows de Onasor Launcher usan (o solicitarán) firma Authenticode a través de [SignPath Foundation](https://signpath.org/) para el proyecto open source [`onasor-launcher`](https://github.com/GonzaloRosano/onasor-launcher). Política: [CODE_SIGNING.md](https://github.com/GonzaloRosano/onasor-launcher/blob/master/docs/CODE_SIGNING.md).
+**Code signing:** los instaladores de Windows usan (o solicitarán) firma Authenticode vía [SignPath Foundation](https://signpath.org/) para el proyecto OSS. Política: [CODE_SIGNING.md](https://github.com/GonzaloRosano/onasor-launcher/blob/master/docs/CODE_SIGNING.md).
 
 ## Otras herramientas (CLI)
 
@@ -45,11 +38,7 @@ Para instalar igual:
 | **onasor-mc** | Minecraft en terminal | [Descargar .exe](https://github.com/GonzaloRosano/onasor/releases/download/mc-v1.0.0/onasor-mc-windows-amd64.exe) | [mc-v1.0.0](https://github.com/GonzaloRosano/onasor/releases/tag/mc-v1.0.0) |
 | **onasor-claude** | Panel de Claude Code | [Descargar .exe](https://github.com/GonzaloRosano/onasor/releases/download/claude-v1.2.1/onasor-claude-windows-amd64.exe) | [claude-v1.2.1](https://github.com/GonzaloRosano/onasor/releases/tag/claude-v1.2.1) |
 
-En cada release está **SHA256SUMS**. Ejemplo:
-
-```powershell
-Get-FileHash .\onasor-vps-windows-amd64.exe -Algorithm SHA256
-```
+En cada release está **SHA256SUMS**.
 
 ### CLI después de bajar
 

@@ -2,38 +2,31 @@
 
 # Onasor
 
-Download the installer, optionally check the SHA-256, done. Source code lives in private repos.
+Download the installer, optionally check the SHA-256, done. Most tool sources are private; the launcher is [open source](https://github.com/GonzaloRosano/onasor-launcher).
 
 [Español](README.es.md) · [Releases](https://github.com/GonzaloRosano/onasor/releases) · [Privacy](PRIVACY.md)
 
 </div>
 
-## Onasor Launcher
+## Onasor Launcher 0.2.0
 
-Desktop launcher for the Aurelia modpack (Fabric). Windows, Linux, and macOS (Apple Silicon).
+Desktop launcher for the Aurelia modpack (Fabric).
 
-Source code (MIT): [`GonzaloRosano/onasor-launcher`](https://github.com/GonzaloRosano/onasor-launcher).
+Source (MIT): [`GonzaloRosano/onasor-launcher`](https://github.com/GonzaloRosano/onasor-launcher).
 
-| OS | File |
+| OS | Download |
 | --- | --- |
-| **Windows x64** | [setup.exe](https://github.com/GonzaloRosano/onasor/releases/latest) (Latest = Windows installer) |
-| **Linux x64** | `onasor-launcher_*_amd64.AppImage` on the [same release](https://github.com/GonzaloRosano/onasor/releases/latest) |
-| **macOS Apple Silicon** | `onasor-launcher_*_aarch64.dmg` on the [same release](https://github.com/GonzaloRosano/onasor/releases/latest) |
+| **Windows x64** | [onasor-launcher_0.2.0_x64-setup.exe](https://github.com/GonzaloRosano/onasor/releases/download/launcher-v0.2.0/onasor-launcher_0.2.0_x64-setup.exe) |
+| **Linux x64** | [onasor-launcher_0.2.0_amd64.AppImage](https://github.com/GonzaloRosano/onasor/releases/download/launcher-v0.2.0/onasor-launcher_0.2.0_amd64.AppImage) |
+| **macOS Apple Silicon** | [onasor-launcher_0.2.0_aarch64.dmg](https://github.com/GonzaloRosano/onasor/releases/download/launcher-v0.2.0/onasor-launcher_0.2.0_aarch64.dmg) |
+| Checksums | [SHA256SUMS](https://github.com/GonzaloRosano/onasor/releases/download/launcher-v0.2.0/SHA256SUMS) |
+| All files | [Release launcher-v0.2.0](https://github.com/GonzaloRosano/onasor/releases/tag/launcher-v0.2.0) |
 
-- Windows: run the setup (no admin). Self-updating.
-- Linux: `chmod +x` the AppImage and run it.
-- macOS: open the DMG. If Gatekeeper blocks: right-click → Open.
-- Checksums: `SHA256SUMS` in the release.
+- **Windows:** run the setup (no admin). If SmartScreen appears: **More info → Run anyway**.
+- **Linux:** `chmod +x` the AppImage and run it.
+- **macOS:** open the DMG. If Gatekeeper blocks: right-click → Open.
 
-### Windows: SmartScreen warning
-
-Microsoft may show *“Windows protected your PC”* / *Unknown publisher* for new installers. This is not malware: the file comes from this repo and you can verify `SHA256SUMS`.
-
-To install anyway:
-1. On the blue screen, click **More info**.
-2. Click **Run anyway**.
-
-**Code signing:** Windows installers for Onasor Launcher use (or will use) Authenticode signing via [SignPath Foundation](https://signpath.org/) for the open-source project [`onasor-launcher`](https://github.com/GonzaloRosano/onasor-launcher). Policy: [CODE_SIGNING.md](https://github.com/GonzaloRosano/onasor-launcher/blob/master/docs/CODE_SIGNING.md).
+**Code signing:** Windows installers use (or will use) Authenticode via [SignPath Foundation](https://signpath.org/). Policy: [CODE_SIGNING.md](https://github.com/GonzaloRosano/onasor-launcher/blob/master/docs/CODE_SIGNING.md).
 
 ## Other tools (CLI)
 
