@@ -1,0 +1,79 @@
+{
+  "repo": "GonzaloRosano/onasor",
+  "description": "Descargas públicas e instaladores de Onasor. El código fuente no vive acá.",
+  "tools": [
+    {
+      "id": "launcher",
+      "name": "Onasor Launcher",
+      "kind": "desktop",
+      "platforms": ["windows-x64"],
+      "tagPrefix": "launcher-v",
+      "install": {
+        "windows": "launcher.ps1"
+      },
+      "summary": "Launcher de escritorio para el modpack Aurelia (Fabric). Se actualiza solo."
+    },
+    {
+      "id": "vps",
+      "name": "onasor-vps",
+      "kind": "cli",
+      "platforms": ["windows-amd64", "windows-arm64"],
+      "tagPrefix": "vps-v",
+      "install": {
+        "windows": "vps.ps1"
+      },
+      "summary": "Gestor de servidores SSH (sesiones, túneles, claves)."
+    },
+    {
+      "id": "cli",
+      "name": "onasor-cli",
+      "kind": "cli",
+      "platforms": ["windows-amd64", "windows-arm64"],
+      "tagPrefix": "cli-v",
+      "install": {
+        "windows": "cli.ps1"
+      },
+      "summary": "Gestión del PC desde la terminal."
+    },
+    {
+      "id": "ports",
+      "name": "onasor-ports",
+      "kind": "cli",
+      "platforms": ["windows-amd64", "windows-arm64", "linux-amd64", "linux-arm64", "darwin-arm64"],
+      "tagPrefix": "ports-v",
+      "install": {
+        "windows": "ports.ps1",
+        "unix": "ports.sh"
+      },
+      "summary": "Puertos, procesos y firewall."
+    },
+    {
+      "id": "mc",
+      "name": "onasor-mc",
+      "kind": "cli",
+      "platforms": ["windows-amd64", "windows-arm64", "linux-amd64", "linux-arm64", "darwin-arm64"],
+      "tagPrefix": "mc-v",
+      "install": {
+        "windows": "mc.ps1",
+        "unix": "mc.sh"
+      },
+      "summary": "Launcher de Minecraft para la terminal."
+    },
+    {
+      "id": "claude",
+      "name": "onasor-claude",
+      "kind": "cli",
+      "platforms": ["windows-amd64", "windows-arm64", "linux-amd64", "linux-arm64", "darwin-arm64"],
+      "tagPrefix": "claude-v",
+      "install": {
+        "windows": "claude.ps1",
+        "unix": "claude.sh"
+      },
+      "summary": "Lanzador y panel para Claude Code."
+    }
+  ],
+  "releases": {
+    "packs": "packs",
+    "launcherLatest": "launcher-latest"
+  }
+}

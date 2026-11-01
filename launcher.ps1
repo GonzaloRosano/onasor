@@ -1,5 +1,5 @@
 <#
-  Instala o actualiza Onasor Launcher (launcher no oficial para play.michiscraft.grosano.com) desde
+  Instala o actualiza Onasor Launcher (launcher no oficial para el modpack Aurelia / Fabric) desde
   las descargas públicas de github.com/GonzaloRosano/onasor. No necesita cuenta de GitHub ni
   permisos de administrador: se instala para tu usuario.
 

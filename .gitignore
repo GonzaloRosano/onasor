@@ -1,2 +1,9 @@
-# este repo solo publica instaladores y releases; los binarios van en Releases
+# Solo instaladores y docs; los binarios van en Releases
 *.exe
+*.msi
+*.zip
+*.sig
+*.blockmap
+.DS_Store
+Thumbs.db
+*.log
