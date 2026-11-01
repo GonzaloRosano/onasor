@@ -6,12 +6,12 @@
       "id": "launcher",
       "name": "Onasor Launcher",
       "kind": "desktop",
-      "platforms": ["windows-x64"],
+      "platforms": ["windows-x64", "linux-amd64", "darwin-arm64"],
       "tagPrefix": "launcher-v",
       "install": {
         "windows": "launcher.ps1"
       },
-      "summary": "Launcher de escritorio para el modpack Aurelia (Fabric). Se actualiza solo."
+      "summary": "Launcher de escritorio para el modpack Aurelia (Fabric). Win/Linux/macOS. Se actualiza solo."
     },
     {
       "id": "vps",
