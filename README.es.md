@@ -2,84 +2,61 @@
 
 # Onasor
 
-Descargas públicas e instaladores de una línea. El código fuente está en repos privados.
+Herramientas de Onasor. Descargá el instalador, verificá el SHA-256 si querés, y listo. El código fuente está en repos privados.
 
 [English](README.md) · [Releases](https://github.com/GonzaloRosano/onasor/releases) · [Privacidad](PRIVACY.md)
 
 </div>
 
-## Descargas
+## Descargar
 
-Los `.exe` / binarios están en **Releases** (no en el árbol del repo). El release [Latest](https://github.com/GonzaloRosano/onasor/releases/latest) es el instalador del Launcher.
+Los instaladores están en [Releases](https://github.com/GonzaloRosano/onasor/releases). El botón **Latest** del repo es el setup del Launcher.
 
-| Herramienta | Windows (x64) | Otros | Release |
+| Herramienta | Qué es | Windows x64 | Más archivos |
 | --- | --- | --- | --- |
-| **Onasor Launcher** | [setup.exe](https://github.com/GonzaloRosano/onasor/releases/latest) | — | [`launcher-v*`](https://github.com/GonzaloRosano/onasor/releases?q=launcher-v&expanded=true) |
-| **onasor-vps** | [amd64.exe](https://github.com/GonzaloRosano/onasor/releases/download/vps-v1.8.0/onasor-vps-windows-amd64.exe) | [arm64](https://github.com/GonzaloRosano/onasor/releases/download/vps-v1.8.0/onasor-vps-windows-arm64.exe) · [linux](https://github.com/GonzaloRosano/onasor/releases/download/vps-v1.8.0/onasor-vps-linux-amd64) · [mac](https://github.com/GonzaloRosano/onasor/releases/download/vps-v1.8.0/onasor-vps-darwin-arm64) | [`vps-v1.8.0`](https://github.com/GonzaloRosano/onasor/releases/tag/vps-v1.8.0) |
-| **onasor-cli** | [amd64.exe](https://github.com/GonzaloRosano/onasor/releases/download/cli-v1.2.0/onasor-cli-windows-amd64.exe) | [arm64](https://github.com/GonzaloRosano/onasor/releases/download/cli-v1.2.0/onasor-cli-windows-arm64.exe) | [`cli-v1.2.0`](https://github.com/GonzaloRosano/onasor/releases/tag/cli-v1.2.0) |
-| **onasor-ports** | [amd64.exe](https://github.com/GonzaloRosano/onasor/releases/download/ports-v1.2.0/onasor-ports-windows-amd64.exe) | [arm64](https://github.com/GonzaloRosano/onasor/releases/download/ports-v1.2.0/onasor-ports-windows-arm64.exe) · [linux](https://github.com/GonzaloRosano/onasor/releases/download/ports-v1.2.0/onasor-ports-linux-amd64) · [mac](https://github.com/GonzaloRosano/onasor/releases/download/ports-v1.2.0/onasor-ports-darwin-arm64) | [`ports-v1.2.0`](https://github.com/GonzaloRosano/onasor/releases/tag/ports-v1.2.0) |
-| **onasor-mc** | [amd64.exe](https://github.com/GonzaloRosano/onasor/releases/download/mc-v1.0.0/onasor-mc-windows-amd64.exe) | [arm64](https://github.com/GonzaloRosano/onasor/releases/download/mc-v1.0.0/onasor-mc-windows-arm64.exe) · [linux](https://github.com/GonzaloRosano/onasor/releases/download/mc-v1.0.0/onasor-mc-linux-amd64) · [mac](https://github.com/GonzaloRosano/onasor/releases/download/mc-v1.0.0/onasor-mc-darwin-arm64) | [`mc-v1.0.0`](https://github.com/GonzaloRosano/onasor/releases/tag/mc-v1.0.0) |
-| **onasor-claude** | [amd64.exe](https://github.com/GonzaloRosano/onasor/releases/download/claude-v1.2.1/onasor-claude-windows-amd64.exe) | [arm64](https://github.com/GonzaloRosano/onasor/releases/download/claude-v1.2.1/onasor-claude-windows-arm64.exe) · [linux](https://github.com/GonzaloRosano/onasor/releases/download/claude-v1.2.1/onasor-claude-linux-amd64) · [mac](https://github.com/GonzaloRosano/onasor/releases/download/claude-v1.2.1/onasor-claude-darwin-arm64) | [`claude-v1.2.1`](https://github.com/GonzaloRosano/onasor/releases/tag/claude-v1.2.1) |
+| **Onasor Launcher** | Minecraft + modpack Aurelia (escritorio) | [Descargar setup](https://github.com/GonzaloRosano/onasor/releases/latest/download/onasor-launcher_0.1.0_x64-setup.exe) | [release](https://github.com/GonzaloRosano/onasor/releases/latest) |
+| **onasor-vps** | Servidores SSH | [Descargar .exe](https://github.com/GonzaloRosano/onasor/releases/download/vps-v1.8.0/onasor-vps-windows-amd64.exe) | [vps-v1.8.0](https://github.com/GonzaloRosano/onasor/releases/tag/vps-v1.8.0) |
+| **onasor-cli** | Gestión del PC | [Descargar .exe](https://github.com/GonzaloRosano/onasor/releases/download/cli-v1.2.0/onasor-cli-windows-amd64.exe) | [cli-v1.2.0](https://github.com/GonzaloRosano/onasor/releases/tag/cli-v1.2.0) |
+| **onasor-ports** | Puertos y firewall | [Descargar .exe](https://github.com/GonzaloRosano/onasor/releases/download/ports-v1.2.0/onasor-ports-windows-amd64.exe) | [ports-v1.2.0](https://github.com/GonzaloRosano/onasor/releases/tag/ports-v1.2.0) |
+| **onasor-mc** | Minecraft en terminal | [Descargar .exe](https://github.com/GonzaloRosano/onasor/releases/download/mc-v1.0.0/onasor-mc-windows-amd64.exe) | [mc-v1.0.0](https://github.com/GonzaloRosano/onasor/releases/tag/mc-v1.0.0) |
+| **onasor-claude** | Panel de Claude Code | [Descargar .exe](https://github.com/GonzaloRosano/onasor/releases/download/claude-v1.2.1/onasor-claude-windows-amd64.exe) | [claude-v1.2.1](https://github.com/GonzaloRosano/onasor/releases/tag/claude-v1.2.1) |
 
-Cada release incluye `SHA256SUMS` para verificar la descarga.
+En cada release está el archivo **SHA256SUMS** para comprobar que el archivo no se alteró:
 
-## Instalar con un comando
+```powershell
+Get-FileHash .\onasor-vps-windows-amd64.exe -Algorithm SHA256
+```
 
-Sin cuenta de GitHub y sin admin. Para actualizar, corré el mismo comando de nuevo.
+Compará el hash con la línea del mismo nombre en `SHA256SUMS`.
 
-### Escritorio
+### Después de bajar
 
-**Onasor Launcher** — launcher no oficial de Minecraft para el modpack Aurelia (Fabric). Inicia sesión con Microsoft; se actualiza solo.
+- **Launcher:** ejecutá el `setup.exe` (instalación por usuario, sin admin). Se actualiza solo.
+- **CLI (`vps`, `cli`, `ports`, `mc`, `claude`):** poné el `.exe` donde quieras (por ejemplo `%LOCALAPPDATA%\Programs\<herramienta>\`) y agregá esa carpeta al PATH de tu usuario, o usá la ruta completa.
+
+ARM64, Linux y macOS (Apple Silicon) están en el mismo release, si la herramienta los publica.
+
+## Confianza
+
+- Los binarios salen de este repo público (`GonzaloRosano/onasor`), en Releases con checksum.
+- El Launcher firma las actualizaciones (minisign); no instala un update si la firma no coincide.
+- No hace falta pegar scripts remotos en PowerShell para instalar.
+
+## Opción avanzada: instalador en una línea
+
+Si preferís automatizar (misma descarga + verificación SHA-256 + PATH):
 
 ```powershell
 irm https://raw.githubusercontent.com/GonzaloRosano/onasor/main/launcher.ps1 | iex
-```
-
-### Terminal (Windows)
-
-```powershell
 irm https://raw.githubusercontent.com/GonzaloRosano/onasor/main/vps.ps1 | iex
-irm https://raw.githubusercontent.com/GonzaloRosano/onasor/main/cli.ps1 | iex
-irm https://raw.githubusercontent.com/GonzaloRosano/onasor/main/ports.ps1 | iex
-irm https://raw.githubusercontent.com/GonzaloRosano/onasor/main/mc.ps1 | iex
-irm https://raw.githubusercontent.com/GonzaloRosano/onasor/main/claude.ps1 | iex
+# ... cli / ports / mc / claude igual
 ```
 
-`onasor-vps` necesita el cliente OpenSSH de Windows (`onasor-vps doctor` lo chequea).
+En Linux/macOS: `ports.sh`, `mc.sh`, `claude.sh` con `curl … | sh`.
 
-### Terminal (Linux / macOS Apple Silicon)
+## Privacidad / desinstalar
 
-```sh
-curl -fsSL https://raw.githubusercontent.com/GonzaloRosano/onasor/main/ports.sh | sh
-curl -fsSL https://raw.githubusercontent.com/GonzaloRosano/onasor/main/mc.sh | sh
-curl -fsSL https://raw.githubusercontent.com/GonzaloRosano/onasor/main/claude.sh | sh
-```
+Política del Launcher: [PRIVACY.md](PRIVACY.md).
 
-## Cómo funcionan los instaladores
-
-1. Buscan el último release de esa herramienta (`vps-v*`, `cli-v*`, `ports-v*`, `mc-v*`, `claude-v*`, `launcher-v*`).
-2. Bajan el binario / setup de tu arquitectura.
-3. Verifican el SHA-256 contra `SHA256SUMS` del mismo release.
-4. Instalan en tu carpeta de usuario y (las CLI) lo agregan al PATH.
-
-Opciones en Windows:
-
-```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/GonzaloRosano/onasor/main/vps.ps1))) -Version v1.4.0 -Dir C:\herramientas -NoPath
-```
-
-En Unix, definí `VERSION` o `DIR` antes de pasar el script a `sh`.
-
-## Estructura
-
-| Ruta | Rol |
-| --- | --- |
-| `*.ps1` / `*.sh` | Instaladores públicos (URLs fijas — no renombrar) |
-| `tools.json` | Catálogo de herramientas y prefijos de tag |
-| `PRIVACY.md` | Política de privacidad del Launcher |
-| [Releases](https://github.com/GonzaloRosano/onasor/releases) | **Los `.exe` y binarios** + `SHA256SUMS`; también `packs` (modpacks) y `launcher-latest` (feed de auto-update, no es el instalador) |
-
-## Desinstalar
-
-- CLI: borrá `%LOCALAPPDATA%\Programs\<herramienta>` (o la carpeta en Unix) y sacala del PATH.
+- CLI: borrá la carpeta del `.exe` y sacala del PATH.
 - Launcher: desinstalá desde Configuración de Windows, o borrá `%LOCALAPPDATA%\Onasor Launcher`.
