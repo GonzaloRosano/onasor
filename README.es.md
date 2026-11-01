@@ -23,6 +23,16 @@ Launcher de escritorio para el modpack Aurelia (Fabric). Windows, Linux y macOS 
 - macOS: abrí el DMG. Si Gatekeeper bloquea: clic derecho → Abrir.
 - Checksums: archivo `SHA256SUMS` del release.
 
+### Windows: aviso de SmartScreen
+
+Microsoft muestra *“Windows protegió su PC”* / *Unknown publisher* porque el instalador **aún no tiene certificado Authenticode de pago** (sin eso Windows no confía en apps nuevas). No es un virus: el archivo sale de este repo y podés verificar `SHA256SUMS`.
+
+Para instalar igual:
+1. En la pantalla azul, **Más información**.
+2. **Ejecutar de todas formas**.
+
+Con el tiempo, si mucha gente lo descarga sin marcarlo como malware, SmartScreen afloja solo. Quitar el aviso de inmediato requiere un certificado de firma de código (de pago), o programas gratis solo para proyectos **open source públicos**.
+
 ## Otras herramientas (CLI)
 
 | Herramienta | Qué es | Windows x64 | Más archivos |

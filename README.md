@@ -23,6 +23,16 @@ Desktop launcher for the Aurelia modpack (Fabric). Windows, Linux, and macOS (Ap
 - macOS: open the DMG. If Gatekeeper blocks: right-click → Open.
 - Checksums: `SHA256SUMS` in the release.
 
+### Windows: SmartScreen warning
+
+Microsoft shows *“Windows protected your PC”* / *Unknown publisher* because the installer has **no paid Authenticode certificate** yet (Windows does not trust brand-new unsigned apps). This is not malware: the file comes from this repo and you can verify `SHA256SUMS`.
+
+To install anyway:
+1. On the blue screen, click **More info**.
+2. Click **Run anyway**.
+
+Reputation builds slowly as more people download it without reporting it. Removing the warning right away needs a paid code-signing certificate, or free OSS signing only for **public open-source** projects.
+
 ## Other tools (CLI)
 
 | Tool | What it is | Windows x64 | More files |
