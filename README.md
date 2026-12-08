@@ -1,6 +1,6 @@
 <div align="center">
 
-# Onasor
+<img src="docs/banner.png" alt="Onasor" width="100%">
 
 Download the installer, optionally check the SHA-256, done. Most tool sources are private; the launcher is [open source](https://github.com/GonzaloRosano/onasor-launcher).
 
